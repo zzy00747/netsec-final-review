@@ -5,38 +5,66 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>网络攻防 · 期末复习总目录</title>
 <style>
-:root{--paper:#faf8f3;--ink:#2d2a24;--ink-light:#6b6558;--accent:#6060d0;--divider:#e0d8c8;--paper-dark:#f0ede0}
+:root{--paper:#faf8f3;--ink:#2d2a24;--ink-light:#6b6558;--accent:#6060d0;--lab:#2f9e6a;--divider:#e0d8c8;--paper-dark:#f0ede0}
 *{box-sizing:border-box}
 body{margin:0;background:var(--paper);color:var(--ink);font-family:'PingFang SC','Noto Sans SC','Segoe UI',system-ui,sans-serif;line-height:1.7}
 .wrap{max-width:940px;margin:0 auto;padding:44px 24px 80px}
 h1{font-size:1.9em;margin:0 0 6px;letter-spacing:.5px}
 .sub{color:var(--ink-light);font-size:.95em;margin-bottom:28px}
-.summary{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:30px}
+h2.sec{font-size:1.12em;margin:38px 0 4px;padding-bottom:6px;border-bottom:1px solid var(--divider);font-weight:700}
+h2.sec:first-of-type{margin-top:0}
+h2.sec .num{color:var(--accent);margin-right:6px}
+h2.sec.labs .num{color:var(--lab)}
+h2.sec .note{font-weight:400;font-size:.82em;color:var(--ink-light);margin-left:8px}
+.summary{display:flex;gap:14px;flex-wrap:wrap;margin:16px 0 22px}
 .card{background:#fff;border:1px solid var(--divider);border-radius:10px;padding:14px 20px;flex:1;min-width:140px;box-shadow:0 1px 6px rgba(0,0,0,.05)}
 .card .n{font-size:1.7em;font-weight:700;color:var(--accent)}
+.card.lab .n{color:var(--lab)}
 .card .l{font-size:.82em;color:var(--ink-light)}
 a.ch{display:block;text-decoration:none;color:inherit;background:#fff;border:1px solid var(--divider);border-left:4px solid var(--accent);border-radius:10px;padding:16px 20px;margin:12px 0;transition:transform .15s,box-shadow .15s}
 a.ch:hover{transform:translateX(3px);box-shadow:0 3px 14px rgba(96,96,208,.18)}
+a.ch.lab{border-left-color:var(--lab)}
+a.ch.lab:hover{box-shadow:0 3px 14px rgba(47,158,106,.2)}
 a.ch .t{font-size:1.12em;font-weight:700;margin-bottom:4px}
 a.ch .m{font-size:.85em;color:var(--ink-light)}
 a.ch.missing{border-left-color:#ccc;opacity:.6}
 .tag{display:inline-block;font-size:.75em;padding:1px 8px;border-radius:4px;background:#eef;color:#3b3bb0;margin-left:8px;vertical-align:middle}
+.tag.lab{background:#e6f6ee;color:#1e7a4f}
 .hint{margin-top:30px;padding:14px 18px;background:var(--paper-dark);border-radius:8px;font-size:.88em;color:var(--ink-light)}
 .hint b{color:var(--ink)}
+.hint+.hint{margin-top:12px}
 </style>
 </head>
 <body><div class="wrap">
 <h1>网络攻防 · 期末复习总目录</h1>
-<div class="sub">第 1–7 章 · 知识清单 + 交互式章节测试（每页含原始幻灯片对照）</div>
+<div class="sub">第 1–7 章课程知识清单 + 4 个实验课件复习页 · 每页含原始幻灯片对照</div>
+
+<h2 class="sec"><span class="num">Ⅰ</span>课程章节<span class="note">理论课 7 章</span></h2>
 <div class="summary">
   <div class="card"><div class="n">7</div><div class="l">章节</div></div>
   <div class="card"><div class="n">112</div><div class="l">知识组件</div></div>
   <div class="card"><div class="n">143</div><div class="l">题目总数</div></div>
   <div class="card"><div class="n">651</div><div class="l">总满分</div></div>
 </div>
-<a class="ch" href="1 网络安全概述.html"><div class="t">1 网络安全概述 <span class="tag">15 知识点</span></div><div class="m">必考 5 · 共 15 题 / 67 分</div></a><a class="ch" href="2 渗透测试.html"><div class="t">2 渗透测试 <span class="tag">19 知识点</span></div><div class="m">必考 7 · 共 19 题 / 89 分</div></a><a class="ch" href="3 拒绝服务攻击与防御.html"><div class="t">3 拒绝服务攻击与防御 <span class="tag">15 知识点</span></div><div class="m">必考 7 · 共 18 题 / 83 分</div></a><a class="ch" href="4 Web攻防.html"><div class="t">4 Web攻防 <span class="tag">13 知识点</span></div><div class="m">必考 5 · 共 18 题 / 83 分</div></a><a class="ch" href="5 网络边界防护技术.html"><div class="t">5 网络边界防护技术 <span class="tag">16 知识点</span></div><div class="m">必考 7 · 共 22 题 / 99 分</div></a><a class="ch" href="6 网络攻击溯源与防范技术.html"><div class="t">6 网络攻击溯源与防范技术 <span class="tag">17 知识点</span></div><div class="m">必考 6 · 共 24 题 / 107 分</div></a><a class="ch" href="7 Pikachu靶场实践.html"><div class="t">7 Pikachu靶场实践 <span class="tag">17 知识点</span></div><div class="m">必考 11 · 共 27 题 / 123 分</div></a><div class="hint">
-<b>用法：</b>点开任一章 → 顶部切换「📖 知识清单」与「📝 章节测试」。<br>
+<a class="ch" href="1 网络安全概述.html"><div class="t">1 网络安全概述 <span class="tag">15 知识点</span></div><div class="m">必考 5 · 共 15 题 / 67 分</div></a><a class="ch" href="2 渗透测试.html"><div class="t">2 渗透测试 <span class="tag">19 知识点</span></div><div class="m">必考 7 · 共 19 题 / 89 分</div></a><a class="ch" href="3 拒绝服务攻击与防御.html"><div class="t">3 拒绝服务攻击与防御 <span class="tag">15 知识点</span></div><div class="m">必考 7 · 共 18 题 / 83 分</div></a><a class="ch" href="4 Web攻防.html"><div class="t">4 Web攻防 <span class="tag">13 知识点</span></div><div class="m">必考 5 · 共 18 题 / 83 分</div></a><a class="ch" href="5 网络边界防护技术.html"><div class="t">5 网络边界防护技术 <span class="tag">16 知识点</span></div><div class="m">必考 7 · 共 22 题 / 99 分</div></a><a class="ch" href="6 网络攻击溯源与防范技术.html"><div class="t">6 网络攻击溯源与防范技术 <span class="tag">17 知识点</span></div><div class="m">必考 6 · 共 24 题 / 107 分</div></a><a class="ch" href="7 Pikachu靶场实践.html"><div class="t">7 Pikachu靶场实践 <span class="tag">17 知识点</span></div><div class="m">必考 11 · 共 27 题 / 123 分</div></a>
+
+<h2 class="sec labs"><span class="num">Ⅱ</span>实验课件<span class="note">实验课 4 个 · 以原理 + 操作过程 + 完整命令为主</span></h2>
+<div class="summary">
+  <div class="card lab"><div class="n">4</div><div class="l">实验课件</div></div>
+  <div class="card lab"><div class="n">152</div><div class="l">原始幻灯片</div></div>
+  <div class="card lab"><div class="n">118</div><div class="l">知识组件</div></div>
+  <div class="card lab"><div class="n">38</div><div class="l">题目 / 400 分</div></div>
+</div>
+<a class="ch lab" href="labs/1 Metasploitable2-Linux靶机实践.html"><div class="t">实验一 · Metasploitable2-Linux 靶机实践 <span class="tag lab">28 知识点</span></div><div class="m">19 个端口从探测到 getshell 的完整利用链 · 9 题 / 100 分 · 30 页幻灯片</div></a><a class="ch lab" href="labs/2 内网渗透DC1横向DC2.html"><div class="t">实验二 · 内网渗透 DC-1 横向 DC-2 <span class="tag lab">24 知识点</span></div><div class="m">Drupalgeddon 打点 → SUID 提权 → autoroute+proxychains 建隧道 → 双机攻陷 · 10 题 / 100 分 · 21 页</div></a><a class="ch lab" href="labs/3 Pikachu靶场实践.html"><div class="t">实验三 · Pikachu 靶场实践 <span class="tag lab">53 知识点</span></div><div class="m">16 大类 Web 漏洞逐关原理与可直接粘贴的 payload · 10 题 / 100 分 · 84 页</div></a><a class="ch lab" href="labs/4 追踪溯源应急响应.html"><div class="t">实验四 · 追踪溯源应急响应 <span class="tag lab">13 知识点</span></div><div class="m">Linux 应急取证 8 个问答题的答案与证据链命令 · 9 题 / 100 分 · 17 页</div></a>
+
+<div class="hint">
+<b>用法：</b>点开任一章 / 任一实验 → 顶部切换「📖 知识清单」与「📝 章节测试」。<br>
 知识清单右侧是<b>原始幻灯片对照栏</b>，标题末尾的 [页N] 可点击跳转到对应幻灯片；折叠块是自测答案，先自己答再展开。<br>
 章节测试是<b>交互式答题</b>：答完点「一键批改」自动出分与解析；主观题可点「AI一键批改」导出 JSON 后再批。
+</div>
+<div class="hint">
+<b>实验页怎么背：</b>每个实验的知识清单按 <b>原理 → 操作过程 → 完整命令</b> 三层写。<code>kp</code> 标出的参数是必须记住的，
+「易错」框里是踩过的坑（例如实验二幻灯拓扑 IP 与终端实测不一致，以 <code>ip addr</code> / <code>ip route</code> 为准；
+少数幻灯片截图文字模糊处以 ⟨模糊⟩ 标注，未编造数值，对着右栏原图核对）。
 </div>
 </div></body></html>
